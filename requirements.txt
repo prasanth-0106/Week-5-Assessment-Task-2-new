@@ -1,0 +1,5 @@
+openai
+tenacity
+httpx
+python-dotenv
+pytest
